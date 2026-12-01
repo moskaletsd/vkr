@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="26.0.0">
+  <diagram name="Запись проекта на защиту" id="lab3-booking-sequence">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1160" pageHeight="895" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="notation" value="UML / ДИАГРАММА ПОСЛЕДОВАТЕЛЬНОСТИ" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#285A9B;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="36" y="18" width="1088" height="24" />
+        </mxCell>
+        <mxCell id="title" value="Запись проекта на защиту" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=27;fontStyle=1;fontColor=#14243B;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="36" y="43" width="1088" height="35" />
+        </mxCell>
+        <mxCell id="subtitle" value="Подтверждение записи, обновление запросов и обработка ответа API" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;fontColor=#435571;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="36" y="82" width="1088" height="24" />
+        </mxCell>
+        <mxCell id="alt" value="" style="rounded=0;fillColor=none;strokeColor=#596D88;strokeWidth=1.4;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="37" y="418" width="1087" height="400" />
+        </mxCell>
+        <mxCell id="alt-separator" value="" style="line;strokeColor=#596D88;dashed=1;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="37" y="618" width="1087" height="1" />
+        </mxCell>
+        <mxCell id="manager" value="Руководитель проекта" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=40;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#546D8D;fillColor=#EAF2FF;" vertex="1" parent="1">
+          <mxGeometry x="24.0" y="126" width="180" height="702" as="geometry" />
+        </mxCell>
+        <mxCell id="screen" value="Экран записи" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=40;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#546D8D;fillColor=#EAF2FF;" vertex="1" parent="1">
+          <mxGeometry x="334.0" y="126" width="180" height="702" as="geometry" />
+        </mxCell>
+        <mxCell id="logic" value="Логика записи" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=40;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#546D8D;fillColor=#EAF2FF;" vertex="1" parent="1">
+          <mxGeometry x="644.0" y="126" width="180" height="702" as="geometry" />
+        </mxCell>
+        <mxCell id="api" value="API EduFlow" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;size=40;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#546D8D;fillColor=#EAF2FF;" vertex="1" parent="1">
+          <mxGeometry x="954.0" y="126" width="180" height="702" as="geometry" />
+        </mxCell>
+        <mxCell id="m0" value="Подтвердить выбранный слот" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;exitX=0.5;exitY=0.1282051282051282;entryX=0.5;entryY=0.1282051282051282;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#596D88;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="manager" target="screen">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" value="Подтвердить запись" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;exitX=0.5;exitY=0.19946581196581198;entryX=0.5;entryY=0.19946581196581198;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#596D88;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="screen" target="logic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" value="Заблокировать повтор" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;exitX=0.5;exitY=0.27061965811965816;entryX=0.5;entryY=0.31335470085470085;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#596D88;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="logic" target="logic">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="794.0" y="316.0" />
+              <mxPoint x="794.0" y="346.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3" value="Запросить запись на слот" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;exitX=0.5;exitY=0.370405982905983;entryX=0.5;entryY=0.370405982905983;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#596D88;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="logic" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m4" value="Запись подтверждена" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;curved=0;rounded=0;strokeColor=#999999;fontColor=#999999;exitX=0.5;exitY=0.4415598290598291;entryX=0.5;entryY=0.4415598290598291;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#596D88;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="api" target="logic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m5" value="Обновить слоты, очередь и запись" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;exitX=0.5;exitY=0.5128205128205128;entryX=0.5;entryY=0.5128205128205128;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#596D88;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="logic" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m6" value="Актуальные данные" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;curved=0;rounded=0;strokeColor=#999999;fontColor=#999999;exitX=0.5;exitY=0.5840811965811965;entryX=0.5;entryY=0.5840811965811965;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#596D88;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="api" target="logic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m7" value="Показать подтверждение" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;curved=0;rounded=0;strokeColor=#999999;fontColor=#999999;exitX=0.5;exitY=0.6552350427350427;entryX=0.5;entryY=0.6552350427350427;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#596D88;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="logic" target="screen">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m8" value="Слот уже занят" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;curved=0;rounded=0;strokeColor=#999999;fontColor=#999999;exitX=0.5;exitY=0.7264957264957266;entryX=0.5;entryY=0.7264957264957266;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#596D88;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="api" target="logic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m9" value="Показать причину отказа" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;curved=0;rounded=0;strokeColor=#999999;fontColor=#999999;exitX=0.5;exitY=0.7977564102564102;entryX=0.5;entryY=0.7977564102564102;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#596D88;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="logic" target="screen">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m10" value="Обновить слоты, очередь и запись" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;exitX=0.5;exitY=0.8689102564102564;entryX=0.5;entryY=0.8689102564102564;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#596D88;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="logic" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m11" value="Актуальные данные" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;curved=0;rounded=0;strokeColor=#999999;fontColor=#999999;exitX=0.5;exitY=0.9401709401709402;entryX=0.5;entryY=0.9401709401709402;fontFamily=Arial;fontSize=15;fontColor=#14243B;strokeColor=#596D88;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="api" target="logic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="allowed" value="[API подтвердил запись]" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontColor=#435571;fillColor=#FFFFFF;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="145.75" y="421" width="180.5" height="18" />
+        </mxCell>
+        <mxCell id="taken" value="[API сообщил, что слот занят]" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontColor=#435571;fillColor=#FFFFFF;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="117.25" y="621" width="225.5" height="18" />
+        </mxCell>
+        <mxCell id="alt-tag" value="alt" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontColor=#435571;fillColor=#FFFFFF;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="41.75" y="421" width="30.5" height="18" />
+        </mxCell>
+        <mxCell id="legend" value="Логика записи инициирует обновление запросов выбранной защиты через TanStack Query." style="text;html=1;align=left;verticalAlign=middle;fontSize=14;fontColor=#435571;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="36" y="856" width="1088" height="27" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
