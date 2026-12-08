@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="26.0.0">
+  <diagram name="AS-IS. Защита в процессе на базе Odoo" id="lab3-defense-as-is">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1200" pageHeight="356" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="notation" value="UML / ДИАГРАММА ДЕЯТЕЛЬНОСТИ" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#285A9B;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="36" y="18" width="1128" height="24" />
+        </mxCell>
+        <mxCell id="title" value="AS-IS. Защита в процессе на базе Odoo" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=27;fontStyle=1;fontColor=#14243B;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="36" y="43" width="1128" height="35" />
+        </mxCell>
+        <mxCell id="subtitle" value="Граница процесса: подготовка защиты команды и фиксация результата" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=0;fontColor=#435571;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="36" y="82" width="1128" height="24" />
+        </mxCell>
+        <mxCell id="start" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#14243B;fillColor=#FFFFFF;strokeColor=#697D98;strokeWidth=1.6;ellipse;aspect=fixed;fillColor=#223753;strokeColor=#223753;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="36" y="167" width="22" height="22" />
+        </mxCell>
+        <mxCell id="plan" value="&lt;span style=&quot;font-size:12px;color:#697D98;&quot;&gt;&lt;b&gt;ПОДГОТОВКА&lt;/b&gt;&lt;/span&gt;&lt;br&gt;Запланировать&lt;br&gt;защиту команды" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#14243B;fillColor=#FFFFFF;strokeColor=#697D98;strokeWidth=1.6;rounded=1;arcSize=15;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="96" y="138" width="290" height="80" />
+        </mxCell>
+        <mxCell id="defense" value="&lt;span style=&quot;font-size:12px;color:#697D98;&quot;&gt;&lt;b&gt;ПРОВЕДЕНИЕ&lt;/b&gt;&lt;/span&gt;&lt;br&gt;Представить&lt;br&gt;результат проекта" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#14243B;fillColor=#FFFFFF;strokeColor=#697D98;strokeWidth=1.6;rounded=1;arcSize=15;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="443" y="138" width="290" height="80" />
+        </mxCell>
+        <mxCell id="grade" value="&lt;span style=&quot;font-size:12px;color:#697D98;&quot;&gt;&lt;b&gt;ОЦЕНИВАНИЕ&lt;/b&gt;&lt;/span&gt;&lt;br&gt;Оценить работу по критериям&lt;br&gt;и зафиксировать результат" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#14243B;fillColor=#FFFFFF;strokeColor=#697D98;strokeWidth=1.6;rounded=1;arcSize=15;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="790" y="138" width="290" height="80" />
+        </mxCell>
+        <mxCell id="end" value="" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontColor=#14243B;fillColor=#FFFFFF;strokeColor=#697D98;strokeWidth=1.6;ellipse;aspect=fixed;fillColor=#FFFFFF;strokeColor=#223753;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1136" y="167" width="22" height="22" />
+        </mxCell>
+        <mxCell id="end-dot" value="" style="ellipse;aspect=fixed;fillColor=#223753;strokeColor=none;pointerEvents=0;" vertex="1" parent="end">
+          <mxGeometry as="geometry" x="5" y="5" width="12" height="12" />
+        </mxCell>
+        <mxCell id="start-to-plan" value="" style="html=1;rounded=0;edgeStyle=segmentEdgeStyle;strokeColor=#596D88;strokeWidth=1.5;fontSize=13;fontColor=#435571;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;" edge="1" parent="1" source="start" target="plan">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="plan-to-defense" value="" style="html=1;rounded=0;edgeStyle=segmentEdgeStyle;strokeColor=#596D88;strokeWidth=1.5;fontSize=13;fontColor=#435571;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;" edge="1" parent="1" source="plan" target="defense">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="defense-to-grade" value="" style="html=1;rounded=0;edgeStyle=segmentEdgeStyle;strokeColor=#596D88;strokeWidth=1.5;fontSize=13;fontColor=#435571;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;" edge="1" parent="1" source="defense" target="grade">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="grade-to-end" value="" style="html=1;rounded=0;edgeStyle=segmentEdgeStyle;strokeColor=#596D88;strokeWidth=1.5;fontSize=13;fontColor=#435571;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;" edge="1" parent="1" source="grade" target="end">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="scope" value="Источник описывает планирование и учёт результатов. Механика записи и очереди не раскрыта." style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontColor=#435571;fillColor=#FFFFFF;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="258.5" y="251" width="683.0" height="18" />
+        </mxCell>
+        <mxCell id="legend" value="Источник: Афанасьев, Горлушкина, Шутов, 2023, с. 95 и 99." style="text;html=1;align=left;verticalAlign=middle;fontSize=14;fontColor=#435571;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="36" y="317" width="1128" height="27" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
